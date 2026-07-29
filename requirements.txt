@@ -1,0 +1,2 @@
+onvif-zeep==0.2.12
+requests==2.32.3

@@ -1,0 +1,9 @@
+services:
+  onvif-relay:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: onvif-events-to-mattermost
+    restart: unless-stopped
+    env_file:
+      - .env
