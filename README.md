@@ -1,8 +1,8 @@
-# ONVIF Events to Mattermost Webhook Relay
+# ONVIF Events to Slack-compatible Webhook Relay
 
 This project runs a Dockerized Python service that:
 
-1. Connects to a Dahua NVR over ONVIF.
+1. Connects to an ONVIF device.
 2. Subscribes/pulls ONVIF events continuously.
 3. Forwards events to a Slack-compatible incoming webhook (Mattermost).
 
@@ -69,4 +69,4 @@ Set `DRY_RUN=true` in `.env` and run:
 docker compose up --build
 ```
 
-The service will print payloads instead of posting to Mattermost.
+The service will print payloads instead of posting to webhook.
